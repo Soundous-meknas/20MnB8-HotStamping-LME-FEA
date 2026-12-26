@@ -73,7 +73,7 @@ Extracting data along the half cross-section path (`0 → 102 mm`, from Bottom C
 ├── Path_850C.rpt                  # Cross-section path data at t = 0.5 s (850 °C)
 ├── plot_700C_results.py           # Python script for 700 °C validation plots
 ├── compare_700C_vs_850C.py        # Python script for 700 °C vs. 850 °C comparison
-├── plot_path_comparison_2.py      # Python script for cross-section path plots
+├── plot_path_comparison.py      # Python script for cross-section path plots
 ├── 700C_Validation_Plots.png      # Output figure (300 DPI)
 ├── Comparison_700C_vs_850C.png    # Output figure (300 DPI)
 ├── Path_Comparison_700C_vs_850C.png # Output figure (300 DPI)
@@ -90,7 +90,7 @@ Extracting data along the half cross-section path (`0 → 102 mm`, from Bottom C
 2. Run any script from the project folder:
    ```bash
    python compare_700C_vs_850C.py
-   python plot_path_comparison_2.py
+   python plot_path_comparison.py
    ```
 
 ---
