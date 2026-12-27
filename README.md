@@ -41,7 +41,7 @@ The simulation is based on the study by **Khalatbari & McDermid (2026)** on miti
 | **Thermal Properties (k, cp, ρ)** | Standard PHS values | Standard PHS literature | 22MnB5 / 20MnB8 | Model transient heat transfer and die cooling rates | Assumed from literature |
 | **Friction Coefficient (μ)** | `0.15` (Penalty, isotropic) | Standard hot-stamping literature | 22MnB5 / 20MnB8 | Represent tool–blank interfacial friction during drawing | Assumed from literature (not calibrated for Zn coating) |
 | **Thermal Contact Conductance (h)** | `3000 W/(m²·K)` (`3 mW/(mm²·°C)` at `0 mm` clearance; tabular drop to `0` at `0.3 mm`) | Standard hot-stamping literature | 22MnB5 / 20MnB8 | Control heat extraction from hot blank to cold dies | Assumed from literature (not experimentally calibrated) |
-| **Critical Martensitic Cooling Rate** | `> 30 °C/s` | Standard PHS metallurgy literature | 22MnB5 / 20MnB8 | Indirect benchmark to verify martensitic hardenability | Literature benchmark |
+| **Reference Martensitic Cooling Rate** | `~27–30 °C/s` (used as `> 30 °C/s` benchmark) | Typical boron-steel PHS literature (e.g., 22MnB5 / 20MnB8) | 22MnB5 / 20MnB8 | Indicative benchmark for martensitic hardenability (varies with exact chemistry and austenitization route) | Literature benchmark |
 
 ---
 
@@ -49,12 +49,12 @@ The simulation is based on the study by **Khalatbari & McDermid (2026)** on miti
 
 | Parameter | 700 °C (Low-Temp) | 850 °C (Conventional) | Metallurgical Meaning |
 | :--- | :---: | :---: | :--- |
-| **Bottom Cooling Rate** (`600 → 200 °C`, Node 2221) | `309.4 °C/s` | `315.9 °C/s` | Both exceed the critical martensitic cooling rate (`> 30 °C/s`). |
+| **Bottom Cooling Rate** (`600 → 200 °C`, Node 2221) | `309.4 °C/s` | `315.9 °C/s` | Well above the typical `~30 °C/s` PHS martensitic cooling benchmark. |
 | **Shoulder Cooling Rate** (`500 → 200 °C`, Node 3629) | `108.1 °C/s` | `116.9 °C/s` | Sufficiently fast cooling for martensite formation. |
 | **Shoulder Temp. at Bending Peak** (`t = 0.35 s`) | `514.4 °C` | `620.7 °C` | `850 °C` stays `+106 °C` hotter during peak bending (LME risk). |
 | **Shoulder Peak Tensile Stress** (`Max. Principal`) | `465.5 MPa` | `365.9 MPa` | Lower flow stress at `850 °C`, but high enough to open LME cracks with liquid Zn. |
 | **Shoulder Max. Plastic Strain** (`PEEQ`) | `13.38%` | `17.42%` | Higher plastic strain at `850 °C` increases LME susceptibility. |
-| **Energy Balance** (`Mean KE/IE` during Forming) | `3.79%` | `4.72%` | Both stay below `5%`, confirming quasi-static stability. |
+| **Energy Balance** (`Mean KE/IE` during Forming) | `3.79%` | `4.72%` | Both stay below `5%`, indicating an acceptable quasi-static energy ratio (full mass-scaling sensitivity noted in Future Work). |
 
 ### Spatial Distribution Along the U-Channel (`t = 0.5 s`)
 Extracting data along the half cross-section path (`0 → 102 mm`, from Bottom Center `Node 2221` to Flange Edge `Node 4421`):
