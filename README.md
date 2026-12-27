@@ -5,8 +5,8 @@ This is an independent computational metallurgy project where I modeled the 3D h
 > **Scope Note:** This model does not directly simulate LME crack initiation or propagation. Instead, it provides a numerical assessment of the local thermo-mechanical conditions (`T`, maximum principal tensile stress, and `PEEQ`) associated with LME susceptibility during hot stamping.
 
 The simulation is based on the study by **Khalatbari & McDermid (2026)** on mitigating **Liquid Metal Embrittlement (LME)** in Zn-coated PHS. The main goal is to compare two initial blank temperatures:
-- **850 °C (Conventional Hot Stamping):** Above the Fe–Zn peritectic temperature (**782 °C**), where liquid Zn is present and can cause LME cracking under tensile stress.
-- **700 °C (Low-Temperature Direct Hot Press Forming):** Below **782 °C**, aiming to avoid the LME window while still achieving fast enough die quenching for a full martensitic microstructure.
+- **850 °C (Conventional Hot Stamping):** Above the `782 °C` Fe–Zn peritectic reference temperature, where—depending on coating composition and Fe–Zn intermetallic evolution—liquid Zn phases can be present and increase LME susceptibility under tensile stress.
+- **700 °C (Low-Temperature Direct Hot Press Forming):** Below the `782 °C` Fe–Zn reference threshold examined in the reference study, aiming to reduce the thermo-mechanical window associated with LME while maintaining rapid die quenching.
 
 ---
 
