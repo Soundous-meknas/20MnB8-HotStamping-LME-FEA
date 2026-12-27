@@ -39,8 +39,8 @@ The simulation is based on the study by **Khalatbari & McDermid (2026)** on miti
 | **Process Time Steps** | Forming: `0.5 s`; Quenching: `5.0 s` | Standard hot-stamping cycle | 22MnB5 / 20MnB8 | Capture forming deformation followed by closed-die quenching | Assumed from literature |
 | **Temp.-Dependent Flow Stress & E(T)** | Tabular data (`20–850 °C`) | Standard PHS literature | 22MnB5 / 20MnB8 | Capture thermal softening during high-temperature forming | Assumed from literature (not lab-calibrated) |
 | **Thermal Properties (k, cp, ρ)** | Standard PHS values | Standard PHS literature | 22MnB5 / 20MnB8 | Model transient heat transfer and die cooling rates | Assumed from literature |
-| **Friction Coefficient (μ)** | `[قيمة الاحتكاك من Abaqus]` | Standard hot-stamping literature | 22MnB5 / 20MnB8 | Represent tool–blank interfacial friction during drawing | Assumed from literature (not calibrated for Zn coating) |
-| **Thermal Contact Conductance (h)** | `[قيمة التوصيل الحراري من Abaqus]` | Standard hot-stamping literature | 22MnB5 / 20MnB8 | Control heat extraction from hot blank to cold dies | Assumed from literature (not experimentally calibrated) |
+| **Friction Coefficient (μ)** | `0.15` (Penalty, isotropic) | Standard hot-stamping literature | 22MnB5 / 20MnB8 | Represent tool–blank interfacial friction during drawing | Assumed from literature (not calibrated for Zn coating) |
+| **Thermal Contact Conductance (h)** | `3000 W/(m²·K)` (`3 mW/(mm²·°C)` at `0 mm` clearance; tabular drop to `0` at `0.3 mm`) | Standard hot-stamping literature | 22MnB5 / 20MnB8 | Control heat extraction from hot blank to cold dies | Assumed from literature (not experimentally calibrated) |
 | **Critical Martensitic Cooling Rate** | `> 30 °C/s` | Standard PHS metallurgy literature | 22MnB5 / 20MnB8 | Indirect benchmark to verify martensitic hardenability | Literature benchmark |
 
 ---
