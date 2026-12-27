@@ -51,14 +51,14 @@ The simulation is based on the study by **Khalatbari & McDermid (2026)** on miti
 | :--- | :---: | :---: | :--- |
 | **Bottom Cooling Rate** (`600 → 200 °C`, Node 2221) | `309.4 °C/s` | `315.9 °C/s` | Well above the typical `~30 °C/s` PHS martensitic cooling benchmark. |
 | **Shoulder Cooling Rate** (`500 → 200 °C`, Node 3629) | `108.1 °C/s` | `116.9 °C/s` | Sufficiently fast cooling for martensite formation. |
-| **Shoulder Temp. at Bending Peak** (`t = 0.35 s`) | `514.4 °C` | `620.7 °C` | `850 °C` stays `+106 °C` hotter during peak bending (LME risk). |
-| **Shoulder Peak Tensile Stress** (`Max. Principal`) | `465.5 MPa` | `365.9 MPa` | Lower flow stress at `850 °C`, but high enough to open LME cracks with liquid Zn. |
+| **Shoulder Temp. at Bending Peak** (`t = 0.35 s`) | `514.4 °C` | `620.7 °C` | `850 °C` remains `+106 °C` hotter during peak bending (note: actual LME requires spatiotemporal overlap of liquid Zn and tensile stress). |
+| **Shoulder Peak Tensile Stress** (History max, Node 3629) | `465.5 MPa` | `365.9 MPa` | Peak over the forming history; lower flow stress at `850 °C`, but significant tension persists at elevated temperature. |
 | **Shoulder Max. Plastic Strain** (`PEEQ`) | `13.38%` | `17.42%` | Higher plastic strain at `850 °C` increases LME susceptibility. |
 | **Energy Balance** (`Mean KE/IE` during Forming) | `3.79%` | `4.72%` | Both stay below `5%`, indicating an acceptable quasi-static energy ratio (full mass-scaling sensitivity noted in Future Work). |
 
 ### Spatial Distribution Along the U-Channel (`t = 0.5 s`)
 Extracting data along the half cross-section path (`0 → 102 mm`, from Bottom Center `Node 2221` to Flange Edge `Node 4421`):
-- **Max. Principal Stress Peak** occurs at the **Die Shoulder** (`s ≈ 72 mm`): `447.9 MPa` (`700 °C`) vs. `271.2 MPa` (`850 °C`).
+- **Max. Principal Stress Peak (at `t = 0.5 s` snapshot)** occurs at the **Die Shoulder** (`s ≈ 72 mm`): `447.9 MPa` (`700 °C`) vs. `271.2 MPa` (`850 °C`). *(Lower than the history peaks in the table above because this path is extracted at the end of forming rather than at the peak-bending instant.)*
 - **PEEQ Peak** occurs at the **Lower Sidewall / Punch Radius Exit** (`s ≈ 32 mm`) due to bending–unbending: `25.22%` (`700 °C`) vs. `25.57%` (`850 °C`).
 
 ---
